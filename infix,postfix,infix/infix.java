@@ -45,6 +45,7 @@ public class infix {
                             val.push(val1/val2);
                         }
                         op.pop();
+                        op.push(ch);
                     }
                     else{
                         op.push(ch);
