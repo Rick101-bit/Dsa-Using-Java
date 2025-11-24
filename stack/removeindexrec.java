@@ -5,7 +5,6 @@ public class removeindexrec {
         if(st.size()==0){
             return;
         }
-        removebottomrec(st);
         int top =st.pop();
           removebottomrec(st);
         st.push(top);

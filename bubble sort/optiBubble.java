@@ -14,7 +14,7 @@ public class optiBubble {
 
             }
             if (flag == false) {
-                return;
+                break;
                 
             }
         }
